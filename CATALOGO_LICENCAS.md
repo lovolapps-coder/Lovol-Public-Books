@@ -1,6 +1,6 @@
 # Lovol Public Books — Acervo Verificado de Domínio Público
 
-Este repositório hospeda **103 clássicos em português (formato `.epub`)** e suas respectivas **capas editoriais com pinturas históricas reais em domínio público (`PD-old-100`)**, utilizados na aba **Leia no app** do aplicativo **Lovol**.
+Este repositório hospeda **104 clássicos em português (formato `.epub`)** e suas respectivas **capas editoriais com pinturas históricas reais em domínio público (`PD-old-100`)**, utilizados na aba **Leia no app** do aplicativo **Lovol**.
 
 ## Critério Jurídico (Padrão Mundial Blindado)
 Todos os livros incluídos passaram pela verificação dupla:
@@ -118,3 +118,4 @@ Todos os livros incluídos passaram pela verificação dupla:
 | 101 | **Cultura e Opulência do Brasil** | André João Antonil (†1716) | Original PT (1711) | ~240 | [Fonte](https://www.gutenberg.org/ebooks/70662) | [John Constable - Dedham Lock and Mill.jpg](https://commons.wikimedia.org/wiki/File:John_Constable_-_Dedham_Lock_and_Mill.jpg) (Public domain) |
 | 102 | **A Dissolução do Regime Capitalista** | Teixeira Bastos (†1902) | Original PT (1897) | ~51 | [Fonte](https://www.gutenberg.org/ebooks/24701) | [John Constable - Wivenhoe Park, Essex - Google Art](https://commons.wikimedia.org/wiki/File:John_Constable_-_Wivenhoe_Park,_Essex_-_Google_Art_Project.jpg) (Public domain) |
 | 103 | **A Democracia: Estudo sobre o Governo Representativo** | Jaime de Magalhães Lima (†1936) | Original PT (1887) | ~67 | [Fonte](https://www.gutenberg.org/ebooks/24748) | [Cuyp, Aelbert - Landscape with herdsman and cattle](https://commons.wikimedia.org/wiki/File:Cuyp,_Aelbert_-_Landscape_with_herdsman_and_cattle_-_Rijksmuseum.jpg) (Public domain) |
+| 104 | **Sobre a Liberdade** | John Stuart Mill (†1873) | Tradução Comunitária Lovol (CC0 1.0) | ~180 | [Fonte](https://creativecommons.org/publicdomain/zero/1.0/deed.pt-br) | [Claude Monet, The Houses of Parliament, Sunset, 19](https://commons.wikimedia.org/wiki/File:Claude_Monet,_The_Houses_of_Parliament,_Sunset,_1903,_NGA_46523.jpg) (CC0) |
