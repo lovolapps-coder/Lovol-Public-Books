@@ -1,6 +1,6 @@
 # Lovol Public Books — Acervo Verificado de Domínio Público
 
-Este repositório hospeda **100 clássicos em português (formato `.epub`)** e suas respectivas **capas editoriais com pinturas históricas reais em domínio público (`PD-old-100`)**, utilizados na aba **Leia no app** do aplicativo **Lovol**.
+Este repositório hospeda **103 clássicos em português (formato `.epub`)** e suas respectivas **capas editoriais com pinturas históricas reais em domínio público (`PD-old-100`)**, utilizados na aba **Leia no app** do aplicativo **Lovol**.
 
 ## Critério Jurídico (Padrão Mundial Blindado)
 Todos os livros incluídos passaram pela verificação dupla:
@@ -115,3 +115,6 @@ Todos os livros incluídos passaram pela verificação dupla:
 | 98 | **Elementos de Geometria** | Alexis-Claude Clairaut (†1765) | Joaquim Carneiro da Silva (†1818) | ~167 | [Fonte](https://www.gutenberg.org/ebooks/78897) | [Alfred Sisley 027.jpg](https://commons.wikimedia.org/wiki/File:Alfred_Sisley_027.jpg) (Public domain) |
 | 99 | **Viagem ao Norte do Brasil** | Padre Ivo d'Évreux (†1630) | César Augusto Marques (†1900) | ~544 | [Fonte](https://www.gutenberg.org/ebooks/63258) | [Alfred Sisley 028.jpg](https://commons.wikimedia.org/wiki/File:Alfred_Sisley_028.jpg) (Public domain) |
 | 100 | **O Descobrimento da Austrália pelos Portugueses** | Richard Henry Major (†1891) | José Maria de Almeida e Araújo de Lacerda (†1877) | ~49 | [Fonte](https://www.gutenberg.org/ebooks/29428) | [Alfred Sisley 029.jpg](https://commons.wikimedia.org/wiki/File:Alfred_Sisley_029.jpg) (Public domain) |
+| 101 | **Cultura e Opulência do Brasil** | André João Antonil (†1716) | Original PT (1711) | ~240 | [Fonte](https://www.gutenberg.org/ebooks/70662) | [John Constable - Dedham Lock and Mill.jpg](https://commons.wikimedia.org/wiki/File:John_Constable_-_Dedham_Lock_and_Mill.jpg) (Public domain) |
+| 102 | **A Dissolução do Regime Capitalista** | Teixeira Bastos (†1902) | Original PT (1897) | ~51 | [Fonte](https://www.gutenberg.org/ebooks/24701) | [John Constable - Wivenhoe Park, Essex - Google Art](https://commons.wikimedia.org/wiki/File:John_Constable_-_Wivenhoe_Park,_Essex_-_Google_Art_Project.jpg) (Public domain) |
+| 103 | **A Democracia: Estudo sobre o Governo Representativo** | Jaime de Magalhães Lima (†1936) | Original PT (1887) | ~67 | [Fonte](https://www.gutenberg.org/ebooks/24748) | [Cuyp, Aelbert - Landscape with herdsman and cattle](https://commons.wikimedia.org/wiki/File:Cuyp,_Aelbert_-_Landscape_with_herdsman_and_cattle_-_Rijksmuseum.jpg) (Public domain) |
